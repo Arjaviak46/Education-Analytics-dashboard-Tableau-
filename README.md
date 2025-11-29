@@ -160,7 +160,20 @@ The dashboard was shared via Tableau Public for accessibility.
 
 # **Snapshots of Dashboard**
 
-(Add the images you uploaded here — GitHub will display them automatically)
+<img width="1116" height="824" alt="Image" src="https://github.com/user-attachments/assets/0815b7d9-c6cc-47ff-a429-15e406513219" />
+
+#### **Parameters used:**
+
+<img width="153" height="153" alt="Image" src="https://github.com/user-attachments/assets/97558640-2d55-4243-b70b-3b6644c6c6e7" />
+
+<img width="153" height="153" alt="Image" src="https://github.com/user-attachments/assets/d8bdea99-9e36-4f2d-8b00-56a614eae295" />
+
+<img width="153" height="153" alt="Image" src="https://github.com/user-attachments/assets/e71e69ea-9ae8-40f1-b81a-dfbba09cc7ea" />
+
+<img width="153" height="153" alt="Image" src="https://github.com/user-attachments/assets/c402a39d-a3d5-43b4-bd3d-c1ba7c0ffad3" />
+
+<img width="153" height="153" alt="Image" src="https://github.com/user-attachments/assets/3d921305-4745-43d2-a60a-14dd928ef555" />
+
 
 # 
 
